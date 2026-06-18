@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amore 💙</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<div id="pinPage" class="screen">
+
+    <div class="heart">💙</div>
+
+    <h1>Amore</h1>
+    <p>Inserisci il nostro PIN</p>
+
+    <input 
+    type="password" 
+    id="pinInput"
+    maxlength="4"
+    placeholder="••••">
+
+    <button onclick="controllaPIN()">Entra</button>
+
+    <p id="errore"></p>
+
+</div>
+
+
+<div id="app" class="hidden">
+
+<header>
+<h1>Amore 💙</h1>
+<h2>Ciao Biscottino</h2>
+</header>
+
+
+<section class="card">
+
+<h3>💌 Una frase per te</h3>
+
+<p id="frase">
+Sei il mio sorriso preferito.
+</p>
+
+<button onclick="nuovaFrase()">
+Un'altra frase 💙
+</button>
+
+</section>
+
+
+
+<section class="card">
+
+<h3>📞 Marti</h3>
+
+<a class="call" href="tel:3206353319">
+Chiama Marti
+</a>
+
+</section>
+
+
+
+<section class="card">
+
+<h3>🌬️ Respiriamo insieme</h3>
+
+<div class="respiro">
+💙
+</div>
+
+<p>
+Inspira lentamente...
+espira lentamente...
+</p>
+
+</section>
+
+
+
+<section class="card">
+
+<h3>🎮 Giochini</h3>
+
+<button onclick="tris()">
+Gioca a Tris
+</button>
+
+<button onclick="quattro()">
+Quattro in fila
+</button>
+
+</section>
+
+
+
+<section class="card">
+
+<h3>📸 Le nostre foto</h3>
+
+<div class="gallery">
+
+<img src="immagini/foto1.jpg">
+<img src="immagini/foto2.jpg">
+<img src="immagini/foto3.jpg">
+
+</div>
+
+</section>
+
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
